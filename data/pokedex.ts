@@ -21291,7 +21291,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		num: 2016,
 		name: "Fromouda",
 		types: ["Normal"],
-		baseStats: { hp: 185, atk: 66, def: 70, spa: 35, spd: 50, spe: 63 },
+		baseStats: { hp: 185, atk: 66, def: 60, spa: 45, spd: 50, spe: 63 },
 		abilities: { 0: "Gluttony", 1: "Aroma Veil", H: "Regenerator" },
 		heightm: 0.9,
 		weightkg: 35,
