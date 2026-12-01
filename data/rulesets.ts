@@ -16,6 +16,15 @@ export const Rulesets: import('../sim/dex-formats').FormatDataTable = {
 			'Obtainable', 'Team Preview', 'HP Percentage Mod', 'Cancel Mod', 'Endless Battle Clause',
 		],
 	},
+	etheria: {
+		effectType: 'ValidatorRule',
+		name: 'Etheria',
+		desc: "Moe stuff",
+		ruleset: [
+			'Obtainable', 'Sleep Clause Mod', 'Evasion Items Clause', 'Evasion Moves Clause', 'Team Preview', 'HP Percentage Mod', 
+			'Cancel Mod', 'Endless Battle Clause', '+Etherian',
+		],
+	},
 	standard: {
 		effectType: 'ValidatorRule',
 		name: 'Standard',

@@ -224,6 +224,10 @@ export const Tags: { [id: IDEntry]: TagData } = {
 		name: "AG",
 		speciesFilter: species => species.tier === 'AG' || species.tier === '(AG)',
 	},
+	etheriatier: {
+		name: "Etheria Tier",
+		speciesFilter: species => species.isNonstandard === 'Etherian',
+	},
 
 	// Doubles tiers
 	// -------------
@@ -327,6 +331,10 @@ export const Tags: { [id: IDEntry]: TagData } = {
 	nonexistent: {
 		name: "Nonexistent",
 		genericFilter: thing => !!thing.isNonstandard && thing.isNonstandard !== 'Unobtainable',
+	},
+	etherian: {
+		name: "Etherian",
+		genericFilter: thing => thing.isNonstandard === 'Etherian',
 	},
 
 	// filter columns
