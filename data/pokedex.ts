@@ -21360,7 +21360,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		num: 2021,
 		name: "Chromago",
 		types: ["Normal"],
-		baseStats: { hp: 55, atk: 90, def: 45, spa: 90, spd: 45, spe: 70 },
+		baseStats: { hp: 60, atk: 90, def: 45, spa: 90, spd: 45, spe: 90 },
 		abilities: { 0: "Limber", 1: "Klutz", H: "Protean" },
 		heightm: 1.1,
 		weightkg: 11.3,
