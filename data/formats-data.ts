@@ -6312,4 +6312,15 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		doublesTier: "(DOU)",
 		natDexTier: "OU",
 	},
+	rabbini: {
+		tier: "LC",
+	},
+	rabician: {
+		tier: "NFE",
+	},
+	alchare: {
+		tier: "OU",
+		doublesTier: "(DOU)",
+		natDexTier: "OU",
+	},
 };
