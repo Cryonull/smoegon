@@ -21311,7 +21311,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		weightkg: 13,
 		color: "White",
 		tags: ["Etherian"],
-		evos: ["Moneyhog"],
+		evos: ["Rabician"],
 		eggGroups: ["Field"],
 	},
 	rabician: {
