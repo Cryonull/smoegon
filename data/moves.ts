@@ -21362,4 +21362,38 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		target: "normal",
 		type: "Poison",
 	},
+	magmaglob: {
+		num: -1003,
+		accuracy: 85,
+		basePower: 65,
+		category: "Physical",
+		name: "Magma Glob",
+		pp: 20,
+		priority: 0,
+		flags: { protect: 1, mirror: 1, metronome: 1 },
+		sideCondition: 'magmaglob',
+		condition: {
+			duration: 2,
+			// this is a side condition
+			onSideStart(side) {
+				this.add('-sidestart', side, 'move: Magma Glob');
+			},
+			onSideEnd(side) {
+				this.add('-sideend', side, 'move: Magma Glob');
+			},
+			onSwitchIn(pokemon) {
+				if (!pokemon.isGrounded()) return;
+				if (pokemon.hasType('Fire')) {
+					this.add('-sideend', pokemon.side, 'move: Magma Glob', `[of] ${pokemon}`);
+					pokemon.side.removeSideCondition('magmaglob');
+				} else if (pokemon.hasType('Water') || pokemon.hasItem('heavydutyboots')) {
+					// do nothing
+				} else {
+					pokemon.trySetStatus('brn', pokemon.side.foe.active[0]);
+				}
+			},
+		},
+		target: "normal",
+		type: "Fire",
+	},
 };
